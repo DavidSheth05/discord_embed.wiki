@@ -1,4 +1,4 @@
-# Welcome to the Discord Embed wikif
+# Welcome to the Discord Embed wiki
 Discord Embed is a free tool to create fancy and colorful embeds!
 
 # Using Discord Embed
