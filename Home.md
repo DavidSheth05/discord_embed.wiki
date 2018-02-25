@@ -1,6 +1,8 @@
 # Welcome to the Discord Embed wiki
 Discord Embed is a free tool to create fancy and colorful embeds!
 
+![Screenshot of tool](https://i.imgur.com/ywcCeA2.png)
+
 # Using Discord Embed
 You can download the embed tool here: https://mega.nz/#!eWJhRRoQ!I5ezI9D3e0PI3ZSxqReW966Qnhrb6Za4KS2a6reU19s
 
